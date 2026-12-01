@@ -249,7 +249,7 @@ Mide las competencias organizacionales de cada colaborador, compara contra el ni
 
 - [x] Proyecto en Vercel conectado al repo
 - [x] Variables de entorno configuradas
-- [ ] Dominio personalizado (`cerebro.asignar.com.co`) | Asignado: ``
+- [x] Dominio propio: **`cerebro.ecoasignar.com`** (2026-11-30, Claude-Simon), subdominio de ECO. El DNS de `ecoasignar.com` está en Vercel, así que el certificado sale solo. `cerebro-asignar.vercel.app` redirige a la nueva con la misma ruta (`proxy.ts`). `NEXT_PUBLIC_SITE_URL` apunta al dominio nuevo en producción. Cambiar de dominio no acelera la carga: es el mismo servidor de Vercel
 - [ ] Mantener Supabase despierto con tráfico real | Asignado: ``
 
 ---
